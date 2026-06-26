@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="張閔媛的個人電子名片，包含自我介紹、興趣、學習經歷與聯絡方式。">
+  <title>張閔媛 | 個人電子名片</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas id="sparkCanvas" aria-hidden="true"></canvas>
+
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="返回首頁">
+      <span class="brand-mark">M</span>
+      <span data-i18n="brand">張閔媛</span>
+    </a>
+
+    <nav class="nav-links" aria-label="主要導覽">
+      <a href="#about" data-i18n="navAbout">關於</a>
+      <a href="#life" data-i18n="navLife">生活</a>
+      <a href="#contact" data-i18n="navContact">聯絡</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="pill-button" id="langToggle" type="button" aria-label="切換語言">
+        <span class="button-icon">文</span>
+        <span id="langLabel">EN</span>
+      </button>
+      <button class="icon-button" id="themeToggle" type="button" aria-label="切換深淺色主題">
+        <span id="themeIcon">☾</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal" data-i18n="eyebrow">個人電子名片 / Virtual Profile</p>
+        <h1 class="hero-title reveal">
+          <span data-i18n="heroTitleA">你好，我是</span>
+          <strong data-i18n="name">張閔媛</strong>
+        </h1>
+        <p class="hero-text reveal" data-i18n="heroText">
+          台北醫學大學口腔衛生學系學生，喜歡在音樂、遊戲與小說之間收集靈感，也正在探索健康教育與數位內容的交會點。
+        </p>
+
+        <div class="hero-actions reveal">
+          <a class="primary-button magnetic" href="#contact" data-i18n="contactMe">聯絡我</a>
+          <a class="secondary-button magnetic" href="#about" data-i18n="readMore">看更多</a>
+        </div>
+
+        <div class="quick-stats reveal" aria-label="個人摘要">
+          <article>
+            <span class="counter" data-target="21">0</span>
+            <small data-i18n="statAge">歲 / 虛構年齡</small>
+          </article>
+          <article>
+            <span class="counter" data-target="3">0</span>
+            <small data-i18n="statInterests">主要興趣</small>
+          </article>
+          <article>
+            <span class="counter" data-target="128">0</span>
+            <small data-i18n="statPlaylist">首歌單收藏</small>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="portrait-shell" aria-label="張閔媛的抽象視覺肖像">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="avatar-card">
+            <div class="avatar-illustration">
+              <div class="avatar-hair"></div>
+              <div class="avatar-face">
+                <span class="eye left"></span>
+                <span class="eye right"></span>
+                <span class="smile"></span>
+              </div>
+              <div class="avatar-shirt"></div>
+              <div class="music-note note-a">♪</div>
+              <div class="music-note note-b">♫</div>
+            </div>
+            <div class="visual-tags">
+              <span data-i18n="tagMusic">聽音樂</span>
+              <span data-i18n="tagGames">打遊戲</span>
+              <span data-i18n="tagNovels">讀小說</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about-grid" id="about">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="aboutEyebrow">ABOUT</p>
+        <h2 data-i18n="aboutTitle">關於我</h2>
+        <p data-i18n="aboutIntro">
+          這是一份以假資料建立的電子名片範例，呈現一位活潑、細心且對口腔健康推廣有興趣的學生形象。
+        </p>
+      </div>
+
+      <div class="info-card reveal tilt-card">
+        <span class="card-kicker" data-i18n="schoolLabel">學歷</span>
+        <h3 data-i18n="schoolTitle">台北醫學大學 口腔衛生學系</h3>
+        <p data-i18n="schoolText">
+          對預防醫學、衛教溝通與臨床照護流程特別感興趣，喜歡把複雜資訊整理成容易理解的小圖卡與短文。
+        </p>
+      </div>
+
+      <div class="info-card reveal tilt-card">
+        <span class="card-kicker" data-i18n="personalityLabel">個性</span>
+        <h3 data-i18n="personalityTitle">安靜觀察，快速行動</h3>
+        <p data-i18n="personalityText">
+          朋友眼中的她擅長傾聽，也很會在團隊報告的最後一晚把版面救回來。
+        </p>
+      </div>
+
+      <div class="timeline reveal">
+        <article>
+          <span>2024</span>
+          <p data-i18n="timeA">加入系學會活動組，協助設計校園衛教小活動。</p>
+        </article>
+        <article>
+          <span>2025</span>
+          <p data-i18n="timeB">完成「青少年口腔保健」迷你專題，負責問卷與視覺整理。</p>
+        </article>
+        <article>
+          <span>2026</span>
+          <p data-i18n="timeC">規劃以遊戲化方式介紹潔牙習慣的互動內容。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section life-section" id="life">
+      <div class="section-heading reveal">
+        <p class="eyebrow" data-i18n="lifeEyebrow">LIFE SIGNALS</p>
+        <h2 data-i18n="lifeTitle">興趣與日常靈感</h2>
+      </div>
+
+      <div class="interest-grid">
+        <article class="interest-card reveal">
+          <span class="interest-icon">♪</span>
+          <h3 data-i18n="musicTitle">聽音樂</h3>
+          <p data-i18n="musicText">偏好城市流行、Lo-fi 與節奏鮮明的遊戲原聲帶，通勤時會整理心情歌單。</p>
+        </article>
+        <article class="interest-card reveal">
+          <span class="interest-icon">▣</span>
+          <h3 data-i18n="gameTitle">打遊戲</h3>
+          <p data-i18n="gameText">喜歡解謎、RPG 與合作型遊戲，覺得好的遊戲介面和衛教設計一樣需要清楚回饋。</p>
+        </article>
+        <article class="interest-card reveal">
+          <span class="interest-icon">✦</span>
+          <h3 data-i18n="novelTitle">讀小說</h3>
+          <p data-i18n="novelText">常讀奇幻、推理與校園故事，最喜歡角色在壓力中慢慢變勇敢的情節。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel reveal">
+        <div>
+          <p class="eyebrow" data-i18n="contactEyebrow">CONTACT</p>
+          <h2 data-i18n="contactTitle">聯絡我</h2>
+          <p data-i18n="contactText">以下皆為展示用假資料，可替換成真實社群與信箱。</p>
+        </div>
+
+        <div class="contact-list">
+          <a class="contact-item magnetic" href="https://www.instagram.com/" target="_blank" rel="noreferrer">
+            <span>IG</span>
+            <strong>@minyuan_daily</strong>
+          </a>
+          <a class="contact-item magnetic" href="mailto:minyuan.demo@example.com">
+            <span>Email</span>
+            <strong>minyuan.demo@example.com</strong>
+          </a>
+          <a class="contact-item magnetic" href="tel:+886912345678">
+            <span>Phone</span>
+            <strong>+886 912 345 678</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span data-i18n="footerText">© 2026 張閔媛。此網站內容為虛構展示資料。</span>
+  </footer>
+</body>
+</html>
